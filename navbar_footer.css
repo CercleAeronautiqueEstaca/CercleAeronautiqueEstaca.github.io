@@ -701,3 +701,15 @@
         padding: 16px !important; 
     }
 }
+
+
+/* Lien d'adhésion dans le menu mobile (le bouton .nav-btn y est masqué) */
+.nav-adhere {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .nav-adhere {
+        display: block;
+    }
+}

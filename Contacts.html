@@ -71,7 +71,7 @@
             <h2 class="form-title">Envoyez-nous un message</h2>
             
             <div class="success-message" id="successMessage">
-                ✈️ Votre message a décollé avec succès ! Nous vous répondrons dans les plus brefs délais.
+                ✈️ Votre messagerie va s'ouvrir avec le message prérempli : cliquez sur « Envoyer » pour nous l'adresser. Si rien ne s'ouvre, écrivez-nous à cercleaero@estaca.eu.
             </div>
 
             <form class="form" id="contactForm">
@@ -108,7 +108,7 @@
                 </div>
 
                 <button type="submit" class="submit-btn">
-                    ✈️ Envoyer le message
+                    ✈️ Préparer mon e-mail
                 </button>
             </form>
         </div>
@@ -187,7 +187,7 @@
             const formData = new FormData(this);
             const data = Object.fromEntries(formData);
             
-            // Simuler l'envoi
+            // Trace de débogage
             console.log('Données du formulaire:', data);
             
             // Email de destination
@@ -207,17 +207,9 @@
             // Ouvrir le client email par défaut
             window.location.href = `mailto:${emailDestination}?subject=${sujet}&body=${corps}`;
             
-            // Afficher le message de succès
+            // Expliquer au visiteur la dernière étape (le formulaire reste rempli)
             const successMessage = document.getElementById('successMessage');
             successMessage.style.display = 'block';
-            
-            // Réinitialiser le formulaire
-            this.reset();
-            
-            // Masquer le message de succès après 5 secondes
-            setTimeout(() => {
-                successMessage.style.display = 'none';
-            }, 5000);
         });
 
         // Animation des éléments au scroll

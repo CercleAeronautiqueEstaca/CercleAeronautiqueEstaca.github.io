@@ -404,7 +404,7 @@
                 transform: translateX(0);
             }
             100% {
-                transform: translateX(-50%);
+                transform: translateX(calc((-100% - clamp(20px, 5vw, 40px)) / 3));
             }
         }
 

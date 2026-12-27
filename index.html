@@ -123,7 +123,7 @@
                 <div class="text">
                     <h2>Savannah</h2>
                     <p>
-                        Le projet Savannah vise à construire un ULM (Ultra Léger Motorisé) de type Savannah, permettant aux membres de découvrir la construction aéronautique et de participer à termes à son pilotage.
+                        Le projet Savannah vise à construire un ULM (Ultra Léger Motorisé) de type Savannah, permettant aux membres de découvrir la construction aéronautique et de participer à terme à son pilotage.
                     </p>
                 </div>
             </div>
@@ -142,7 +142,7 @@
         </div>
 
         <div class="StrategieetCommunication">
-            <h1>Strategie et communication</h1>
+            <h1>Stratégie et communication</h1>
             <div class="Pole" alt ="Bureau">
                 <div class="logoPole">
                     <img src="/illustration_index/bureau.PNG" alt="Pôle Bureau" >
@@ -215,6 +215,12 @@
                 <div class="LogoPartenaires">
                     <img src="/illustration_partenaires/Thales-Logo.png" alt="logo Thales" onclick="openPageThales()">
                 </div>
+                <div class="LogoPartenaires">
+                    <img src="/illustration_partenaires/ACVS.png" alt="logo Aéroclub du Val de Seine">
+                </div>
+                <div class="LogoPartenaires">
+                    <img src="/illustration_partenaires/AISLER.png" alt="logo AISLER" onclick="openPageAisler()">
+                </div>
                 
                 <!-- Duplication pour un défilement continu -->
                 <div class="LogoPartenaires">
@@ -256,6 +262,12 @@
                 <div class="LogoPartenaires">
                     <img src="/illustration_partenaires/Thales-Logo.png" alt="logo Thales" onclick="openPageThales()">
                 </div>
+                <div class="LogoPartenaires">
+                    <img src="/illustration_partenaires/ACVS.png" alt="logo Aéroclub du Val de Seine">
+                </div>
+                <div class="LogoPartenaires">
+                    <img src="/illustration_partenaires/AISLER.png" alt="logo AISLER" onclick="openPageAisler()">
+                </div>
 
                 <!-- Duplication pour un défilement continu -->
                 <div class="LogoPartenaires">
@@ -296,6 +308,12 @@
 
                 <div class="LogoPartenaires">
                     <img src="/illustration_partenaires/Thales-Logo.png" alt="logo Thales" onclick="openPageThales()">
+                </div>
+                <div class="LogoPartenaires">
+                    <img src="/illustration_partenaires/ACVS.png" alt="logo Aéroclub du Val de Seine">
+                </div>
+                <div class="LogoPartenaires">
+                    <img src="/illustration_partenaires/AISLER.png" alt="logo AISLER" onclick="openPageAisler()">
                 </div>
             </div>
         </div>
@@ -385,11 +403,6 @@
             }
         }
 
-        menuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            menuToggle.classList.toggle('rotate');
-        });
-
         // Fonction pour aller à la section activité (nav bar index)
         function goToHistory() {
             if (window.location.pathname.includes("index.html") || window.location.pathname === "/" || window.location.pathname.endsWith("/index.html")) {
@@ -462,6 +475,9 @@
         }
         function openPageAlcyons() {
             window.open("https://www.alcyons.com/", "_blank");
+        }
+        function openPageAisler() {
+            window.open("https://aisler.net", "_blank");
         }
         function openPageThales() {
             window.open("https://www.thalesgroup.com/fr", "_blank");
